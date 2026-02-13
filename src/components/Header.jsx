@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { AppBar, Toolbar, Container, Button, Box, Stack } from "@mui/material";
-import PhoneOutlined from "@mui/icons-material/PhoneOutlined";
+import Phone from "@mui/icons-material/Phone";
 import { getGeneralQuoteLink } from "../utils/whatsapp";
 
 /**
@@ -135,7 +135,7 @@ const Header = () => {
             <Button
               variant="contained"
               size="small"
-              startIcon={<PhoneOutlined />}
+              startIcon={<Phone />}
               href={getGeneralQuoteLink()}
               target="_blank"
               sx={{

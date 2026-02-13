@@ -1,5 +1,5 @@
 import { Fab, Tooltip } from "@mui/material";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import WhatsApp from "@mui/icons-material/WhatsApp";
 import { getGeneralQuoteLink } from "../utils/whatsapp";
 
 /**
@@ -45,7 +45,7 @@ const WhatsAppButton = () => {
           },
         }}
       >
-        <WhatsAppIcon sx={{ fontSize: { xs: 32, md: 38 } }} />
+        <WhatsApp sx={{ fontSize: { xs: 32, md: 38 } }} />
       </Fab>
     </Tooltip>
   );

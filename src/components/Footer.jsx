@@ -1,6 +1,6 @@
 import { Box, Container, Typography, Stack } from "@mui/material";
 import LocationOnOutlined from "@mui/icons-material/LocationOnOutlined";
-import PhoneOutlined from "@mui/icons-material/PhoneOutlined";
+import Phone from "@mui/icons-material/Phone";
 import EmailOutlined from "@mui/icons-material/EmailOutlined";
 
 /**
@@ -74,7 +74,7 @@ const Footer = () => {
             </Stack>
 
             <Stack direction="row" spacing={1} sx={{ alignItems: "center" }}>
-              <PhoneOutlined sx={{ fontSize: 20, color: "#00d4ff" }} />
+              <Phone sx={{ fontSize: 20, color: "#00d4ff" }} />
               <Typography variant="body2" sx={{ fontSize: "0.9rem" }}>
                 (51) 99999-9999
               </Typography>

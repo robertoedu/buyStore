@@ -22,7 +22,7 @@ import WaterDamageOutlined from "@mui/icons-material/WaterDamageOutlined";
 import BuildOutlined from "@mui/icons-material/BuildOutlined";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import WhatsApp from "@mui/icons-material/WhatsApp";
 import { generateRepairQuote } from "../utils/whatsapp";
 
 const steps = ["Problema", "Modelo", "Confirmação"];
@@ -572,7 +572,7 @@ const ProblemSimulator = () => {
                   variant="contained"
                   size="large"
                   onClick={handleQuoteRequest}
-                  startIcon={<WhatsAppIcon />}
+                  startIcon={<WhatsApp />}
                   sx={{
                     bgcolor: "#25d366",
                     color: "#fff",

@@ -1,8 +1,8 @@
 import { Box, Container, Typography, Paper, Stack } from "@mui/material";
-import ChatOutlinedIcon from "@mui/icons-material/ChatOutlined";
+import ChatBubbleOutlineIcon from "@mui/icons-material/ChatBubbleOutline";
 import SearchOutlinedIcon from "@mui/icons-material/SearchOutlined";
 import BuildOutlinedIcon from "@mui/icons-material/BuildOutlined";
-import VerifiedOutlinedIcon from "@mui/icons-material/VerifiedOutlined";
+import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutline";
 
 /**
  * Seção Como Funciona - Remove objeções e aumenta conversão
@@ -12,7 +12,7 @@ const HowItWorksSection = ({ id }) => {
   const steps = [
     {
       number: "01",
-      icon: <ChatOutlinedIcon sx={{ fontSize: 40 }} />,
+      icon: <ChatBubbleOutlineIcon sx={{ fontSize: 40 }} />,
       title: "Você manda mensagem",
       description:
         "Chama no WhatsApp, descreve o problema e manda uma foto se quiser. Respondemos em minutos.",
@@ -39,7 +39,7 @@ const HowItWorksSection = ({ id }) => {
     },
     {
       number: "04",
-      icon: <VerifiedOutlinedIcon sx={{ fontSize: 40 }} />,
+      icon: <CheckCircleOutlineIcon sx={{ fontSize: 40 }} />,
       title: "Devolvemos testado",
       description:
         "Testamos tudo na sua frente antes de você ir embora. Você recebe garantia por escrito de 90 dias em todos os serviços.",

@@ -1,5 +1,5 @@
 import { Box, Container, Typography, Button, Stack } from "@mui/material";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import WhatsApp from "@mui/icons-material/WhatsApp";
 import { getGeneralQuoteLink } from "../utils/whatsapp";
 
 /**
@@ -82,7 +82,7 @@ const FinalCTA = () => {
             size="large"
             href={getGeneralQuoteLink()}
             target="_blank"
-            startIcon={<WhatsAppIcon sx={{ fontSize: 28 }} />}
+            startIcon={<WhatsApp sx={{ fontSize: 28 }} />}
             sx={{
               bgcolor: "#25d366",
               color: "#fff",

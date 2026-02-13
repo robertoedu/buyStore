@@ -1,0 +1,152 @@
+/**
+ * Estilos globais da landing page
+ * Visual técnico profissional com texturas PCB
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: #0a0e27;
+  color: #e0e6ed;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Customização da Scrollbar - Visual Técnico */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e27;
+  border-left: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(0, 212, 255, 0.3) 0%, rgba(0, 212, 255, 0.6) 100%);
+  border-radius: 2px;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(0, 212, 255, 0.5) 0%, rgba(0, 212, 255, 0.8) 100%);
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 212, 255, 0.5) #0a0e27;
+}
+
+/* Animações globais */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Efeito de foco suave */
+*:focus-visible {
+  outline: 2px solid #00d4ff;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Seleção de texto personalizada */
+::selection {
+  background-color: rgba(0, 212, 255, 0.3);
+  color: #e0e6ed;
+}
+
+/* Textura PCB Global */
+.pcb-texture {
+  background-image: 
+    linear-gradient(rgba(0, 212, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.02) 1px, transparent 1px),
+    radial-gradient(circle at 20% 50%, rgba(0, 212, 255, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(102, 187, 106, 0.03) 0%, transparent 50%);
+  background-size: 50px 50px, 50px 50px, 400px 400px, 600px 600px;
+  background-position: 0 0, 0 0, 0 0, 100% 100%;
+}
+
+/* Classe para labels técnicos */
+.tech-label {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #00d4ff;
+  opacity: 0.8;
+}
+
+/* Animação de diagnóstico/scan */
+@keyframes diagnostic-scan {
+  0% { 
+    box-shadow: inset 0 0 0 rgba(0, 212, 255, 0);
+  }
+  50% { 
+    box-shadow: inset 0 0 20px rgba(0, 212, 255, 0.2);
+  }
+  100% { 
+    box-shadow: inset 0 0 0 rgba(0, 212, 255, 0);
+  }
+}
+
+/* Animação de status pulse */
+@keyframes status-pulse {
+  0%, 100% { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+  50% { 
+    opacity: 0.5; 
+    transform: scale(0.8); 
+  }
+}
